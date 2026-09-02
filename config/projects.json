@@ -1,0 +1,18 @@
+﻿{
+  "masterQQ": "",
+  "enabled": true,
+  "retryCount": 2,
+  "requestTimeoutMs": 15000,
+  "projects": [
+    {
+      "name": "Lotus-ReFactor",
+      "fork": "STC214/Lotus-ReFactor",
+      "upstream": "MOPELotus/Lotus-ReFactor"
+    },
+    {
+      "name": "miao-plugin",
+      "fork": "STC214/miao-plugin",
+      "upstream": "yoimiya-kokomi/miao-plugin"
+    }
+  ]
+}

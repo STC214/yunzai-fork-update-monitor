@@ -1,0 +1,8 @@
+﻿{
+  "name": "yunzai-fork-update-monitor",
+  "displayName": "Yunzai Fork 上游更新监测",
+  "description": "按小时随机检查 fork 项目的上游仓库并通知主人",
+  "version": "1.0.0",
+  "author": "STC214",
+  "license": "MIT"
+}

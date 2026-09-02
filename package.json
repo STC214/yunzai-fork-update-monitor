@@ -1,0 +1,8 @@
+﻿{
+  "name": "yunzai-fork-update-monitor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Yunzai fork upstream update monitor",
+  "main": "index.js",
+  "scripts": { "check": "node --check index.js && node --check apps/monitor.js" }
+}
